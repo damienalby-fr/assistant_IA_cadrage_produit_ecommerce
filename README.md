@@ -4,9 +4,13 @@ Petit prototype qui transforme une demande métier en première proposition de u
 
 ## Pourquoi ce projet
 
-Mon parcours s’est construit autour du digital et de l’e-commerce. Je souhaite montrer comment je peux relier un besoin métier à un cadrage produit exploitable par une équipe, tout en gardant une approche pragmatique de l’intelligence artificielle.
+Depuis une vingtaine d’années, j’évolue dans le digital et l’e-commerce, d’abord en agence puis chez l’annonceur. Mon parcours associe une expérience opérationnelle du commerce en ligne et le pilotage de projets. J’ai occupé des fonctions de chef de projet, de RSI, de responsable et de directeur e-commerce dans des structures variées, du retail aux services, en B2B comme en B2C.
 
-Ce prototype s’inscrit dans cette démarche : partir d’un brief simple, produire une base de discussion structurée, puis laisser les équipes métier, produit et technique la vérifier et la compléter.
+Mon expérience couvre un large périmètre : acquisition, référencement naturel et payant (SEO/SEA), fidélisation, marketing automation, CRM et animation commerciale.
+
+J’ai piloté plusieurs refontes de sites e-commerce, contribué à la mise en place d’un ERP et travaillé sur des configurateurs. J’ai également utilisé différents CMS, notamment PrestaShop, Magento, WooCommerce et Shopify. Chez Rapid Flyer, j’ai exercé pendant plusieurs années comme Product Owner et Product Manager en environnement Agile, notamment sur des projets de refonte de sites et de configurateurs.
+
+Ce prototype illustre ma façon de relier un besoin métier à un cadrage produit exploitable par une équipe, en utilisant l’IA comme aide à la réflexion et en gardant une validation humaine des propositions.
 
 
 ## Fonctionnement
